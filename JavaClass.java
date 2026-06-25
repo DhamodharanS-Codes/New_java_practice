@@ -2,7 +2,7 @@ public class javaClass {
     String name;
     int age;
     javaClass(){
-        System.out.println("Constructor is running")
+        System.out.println("Constructor is running");
     }
     void greeting(String str,int a){
         this.name=str;
